@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rule to Lint"
+  short_description: "Translate repo rules into enforceable checks"
+  default_prompt: "Convert natural-language engineering rules into lint/test/check implementation plan."

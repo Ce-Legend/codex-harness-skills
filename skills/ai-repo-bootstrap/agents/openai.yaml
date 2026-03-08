@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Repo Bootstrap"
+  short_description: "Bootstrap AI-native repository structure"
+  default_prompt: "Initialize an AI-native repository skeleton and create foundational docs and directories."

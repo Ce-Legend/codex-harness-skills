@@ -1,0 +1,102 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="60" x2="1480" y2="840" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6F1E8"/>
+      <stop offset="1" stop-color="#E9EEF5"/>
+    </linearGradient>
+    <linearGradient id="card1" x1="170" y1="292" x2="445" y2="608" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDF8"/>
+      <stop offset="1" stop-color="#F5F0E7"/>
+    </linearGradient>
+    <linearGradient id="card2" x1="520" y1="292" x2="795" y2="608" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FDFDFD"/>
+      <stop offset="1" stop-color="#EEF3F8"/>
+    </linearGradient>
+    <linearGradient id="card3" x1="870" y1="292" x2="1145" y2="608" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFFDFB"/>
+      <stop offset="1" stop-color="#F7EEE8"/>
+    </linearGradient>
+    <filter id="shadow" x="114" y="286" width="1372" height="438" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="12"/>
+      <feGaussianBlur stdDeviation="18"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.07 0 0 0 0 0.08 0 0 0 0 0.11 0 0 0 0.10 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <circle cx="1315" cy="128" r="160" fill="#E6D6C4" fill-opacity="0.55"/>
+  <circle cx="207" cy="760" r="210" fill="#DDE6F2" fill-opacity="0.7"/>
+  <rect x="120" y="112" width="1360" height="1" fill="#1A1A1A" fill-opacity="0.18"/>
+
+  <text x="120" y="180" fill="#111111" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700">
+    I turned OpenAI's harness engineering ideas
+  </text>
+  <text x="120" y="246" fill="#111111" font-family="Georgia, 'Times New Roman', serif" font-size="58" font-weight="700">
+    into 3 reusable Codex skills
+  </text>
+
+  <text x="120" y="794" fill="#3E3E3E" font-family="'Helvetica Neue', Arial, sans-serif" font-size="24">
+    Built for the next indie hacking repo
+  </text>
+
+  <g filter="url(#shadow)">
+    <rect x="150" y="304" width="380" height="360" rx="28" fill="url(#card1)"/>
+    <rect x="610" y="304" width="380" height="360" rx="28" fill="url(#card2)"/>
+    <rect x="1070" y="304" width="380" height="360" rx="28" fill="url(#card3)"/>
+  </g>
+
+  <rect x="182" y="340" width="126" height="34" rx="17" fill="#1A1A1A"/>
+  <text x="203" y="363" fill="#F9F7F2" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700">
+    BOOTSTRAP
+  </text>
+  <text x="182" y="430" fill="#111111" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700">
+    AI Repo
+  </text>
+  <text x="182" y="474" fill="#111111" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700">
+    Bootstrap
+  </text>
+  <text x="182" y="538" fill="#333333" font-family="'Helvetica Neue', Arial, sans-serif" font-size="28">
+    Scaffold an AI-friendly repo
+  </text>
+  <text x="182" y="590" fill="#7A5C3E" font-family="'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700">
+    Docs · Structure · Setup
+  </text>
+
+  <rect x="642" y="340" width="102" height="34" rx="17" fill="#1A1A1A"/>
+  <text x="665" y="363" fill="#F9F7F2" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700">
+    AUDIT
+  </text>
+  <text x="642" y="430" fill="#111111" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700">
+    Agent
+  </text>
+  <text x="642" y="474" fill="#111111" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700">
+    Legibility Audit
+  </text>
+  <text x="642" y="538" fill="#333333" font-family="'Helvetica Neue', Arial, sans-serif" font-size="28">
+    Find what blocks coding agents
+  </text>
+  <text x="642" y="590" fill="#4C6682" font-family="'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700">
+    Docs · Feedback · Debugging
+  </text>
+
+  <rect x="1102" y="340" width="128" height="34" rx="17" fill="#1A1A1A"/>
+  <text x="1125" y="363" fill="#F9F7F2" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="700">
+    ENFORCE
+  </text>
+  <text x="1102" y="430" fill="#111111" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700">
+    Rule to
+  </text>
+  <text x="1102" y="474" fill="#111111" font-family="Georgia, 'Times New Roman', serif" font-size="38" font-weight="700">
+    Lint
+  </text>
+  <text x="1102" y="538" fill="#333333" font-family="'Helvetica Neue', Arial, sans-serif" font-size="28">
+    Convert team rules into checks
+  </text>
+  <text x="1102" y="590" fill="#9A5B3B" font-family="'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700">
+    Lint · Tests · CI
+  </text>
+</svg>

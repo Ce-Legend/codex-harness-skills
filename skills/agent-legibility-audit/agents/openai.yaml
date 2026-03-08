@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Legibility Audit"
+  short_description: "Audit repo legibility for coding agents"
+  default_prompt: "Audit repository legibility for AI agents and output prioritized remediation steps."
